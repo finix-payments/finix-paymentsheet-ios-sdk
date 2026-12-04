@@ -28028,6 +28028,16 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "FinixPaymentSheet",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "FinixPaymentSheet"
       },
       {
@@ -33088,6 +33098,90 @@
       "offset": 4920,
       "length": 26,
       "value": "\"3d_secure_authentication\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 383,
+      "length": 25,
+      "value": "\"X-Finix-Referrer-Source\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 521,
+      "length": 26,
+      "value": "\"CARD_NOT_PRESENT_IOS_SDK\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1859,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1863,
+      "length": 26,
+      "value": "\".\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1888,
+      "length": 5,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1892,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1910,
+      "length": 57,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1934,
+      "length": 1,
+      "value": "\".\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1958,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 1966,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "StringLiteral",
+      "offset": 2263,
+      "length": 28,
+      "value": "\"SIMULATOR_MODEL_IDENTIFIER\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixHTTPHeaders.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2531,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/Library\/Developer\/Xcode\/DerivedData\/FinixPaymentSheet-aukddiwnoqbwykgaahwphyhxutsd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FinixPaymentSheet\/IntermediateBuildFilesPath\/FinixPaymentSheet.build\/Release-iphonesimulator\/FinixPaymentSheet.build\/DerivedSources\/GeneratedAssetSymbols.swift",

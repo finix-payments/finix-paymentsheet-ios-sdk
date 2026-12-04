@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Client headers on API requests: `X-Finix-Referrer-Source`, `X-Finix-Referrer-Source-Version`, `X-Finix-Client-Platform`, `X-Finix-OS-Version`, `X-Finix-Device-Model`, `X-Finix-App-Version`.
+
 ### Changed
 
 - SDK logs no longer copy the application ID into `merchant_id`. Logs now carry `finix_application_id`, and carry `merchant_id` only when the app passes a real merchant ID (`MU…`). DataDog reserves the name `application_id`, so the SDK uses a different name.
