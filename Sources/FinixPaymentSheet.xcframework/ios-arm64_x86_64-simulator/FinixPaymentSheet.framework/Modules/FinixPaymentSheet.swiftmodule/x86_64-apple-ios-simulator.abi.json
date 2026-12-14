@@ -2935,14 +2935,22 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
             "usr": "c:@M@FinixPaymentSheet@objc(cs)TokenResponse(py)fingerprint",
-            "mangledName": "$s17FinixPaymentSheet17TokenizedResponseC11fingerprintSSvp",
+            "mangledName": "$s17FinixPaymentSheet17TokenizedResponseC11fingerprintSSSgvp",
             "moduleName": "FinixPaymentSheet",
             "declAttributes": [
               "Final",
@@ -2960,14 +2968,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
                 "usr": "c:@M@FinixPaymentSheet@objc(cs)TokenResponse(im)fingerprint",
-                "mangledName": "$s17FinixPaymentSheet17TokenizedResponseC11fingerprintSSvg",
+                "mangledName": "$s17FinixPaymentSheet17TokenizedResponseC11fingerprintSSSgvg",
                 "moduleName": "FinixPaymentSheet",
                 "implicit": true,
                 "declAttributes": [
@@ -30141,84 +30157,84 @@
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1659,
+      "offset": 1660,
       "length": 12,
       "value": "\"created_at\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1695,
+      "offset": 1696,
       "length": 12,
       "value": "\"updated_at\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1734,
+      "offset": 1735,
       "length": 17,
       "value": "\"instrument_type\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1775,
+      "offset": 1776,
       "length": 12,
       "value": "\"expires_at\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1815,
+      "offset": 1816,
       "length": 10,
       "value": "\"currency\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "BooleanLiteral",
-      "offset": 4032,
+      "offset": 4042,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "IntegerLiteral",
-      "offset": 4197,
+      "offset": 4207,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "IntegerLiteral",
-      "offset": 4215,
+      "offset": 4225,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "IntegerLiteral",
-      "offset": 5091,
+      "offset": 5101,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 7641,
+      "offset": 7651,
       "length": 15,
       "value": "\"security_code\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 7688,
+      "offset": 7698,
       "length": 18,
       "value": "\"expiration_month\""
     },
     {
       "filePath": "\/Users\/runner\/work\/PaymentSheet\/PaymentSheet\/PaymentSheet\/Sources\/API\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 7737,
+      "offset": 7747,
       "length": 17,
       "value": "\"expiration_year\""
     },

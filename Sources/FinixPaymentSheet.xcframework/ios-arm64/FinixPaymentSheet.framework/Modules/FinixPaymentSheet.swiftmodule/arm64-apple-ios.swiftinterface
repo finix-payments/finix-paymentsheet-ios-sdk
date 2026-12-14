@@ -101,7 +101,7 @@ extension Swift.RandomAccessCollection {
 }
 @objc(TokenResponse) public class TokenizedResponse : ObjectiveC.NSObject, Swift.Decodable {
   @objc final public let id: Swift.String
-  @objc final public let fingerprint: Swift.String
+  @objc final public let fingerprint: Swift.String?
   @objc final public let created: Foundation.Date
   @objc final public let updated: Foundation.Date
   @objc final public let instrument: FinixPaymentSheet.PaymentInstrumentType

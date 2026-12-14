@@ -967,7 +967,7 @@ typedef SWIFT_ENUM_NAMED(NSInteger, ThreeDSStatus, "ThreeDSStatus", open) {
 SWIFT_CLASS_NAMED("TokenizedResponse")
 @interface TokenResponse : NSObject
 @property (nonatomic, readonly, copy) NSString * _Nonnull id;
-@property (nonatomic, readonly, copy) NSString * _Nonnull fingerprint;
+@property (nonatomic, readonly, copy) NSString * _Nullable fingerprint;
 @property (nonatomic, readonly, copy) NSDate * _Nonnull created;
 @property (nonatomic, readonly, copy) NSDate * _Nonnull updated;
 @property (nonatomic, readonly) enum PaymentInstrumentType instrument;
@@ -1954,7 +1954,7 @@ typedef SWIFT_ENUM_NAMED(NSInteger, ThreeDSStatus, "ThreeDSStatus", open) {
 SWIFT_CLASS_NAMED("TokenizedResponse")
 @interface TokenResponse : NSObject
 @property (nonatomic, readonly, copy) NSString * _Nonnull id;
-@property (nonatomic, readonly, copy) NSString * _Nonnull fingerprint;
+@property (nonatomic, readonly, copy) NSString * _Nullable fingerprint;
 @property (nonatomic, readonly, copy) NSDate * _Nonnull created;
 @property (nonatomic, readonly, copy) NSDate * _Nonnull updated;
 @property (nonatomic, readonly) enum PaymentInstrumentType instrument;
