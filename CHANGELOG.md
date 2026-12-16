@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.15] - 2026-12-15
+
 ### Added
 
 - Client headers on API requests: `X-Finix-Referrer-Source`, `X-Finix-Referrer-Source-Version`, `X-Finix-Client-Platform`, `X-Finix-OS-Version`, `X-Finix-Device-Model`, `X-Finix-App-Version`.
@@ -16,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - SDK logs no longer copy the application ID into `merchant_id`. Logs now carry `finix_application_id`, and carry `merchant_id` only when the app passes a real merchant ID (`MU…`). DataDog reserves the name `application_id`, so the SDK uses a different name.
 - The log `merchant_id` now also reads `Configuration.merchantId` when `FinixCredentials.merchantId` is not set.
 - Clarified the documentation of `FinixCredentials.applicationId` and `FinixCredentials.merchantId`.
+- `TokenizedResponse.fingerprint` is now optional (`String?`). The SDK no longer fails to decode a token response that has no `fingerprint`. Swift code that reads `fingerprint` as a `String` must unwrap it.
 - The `[HTTP] RESPONSE` log now also carries the `logref` in its message, for example `[HTTP] RESPONSE: 201 /tokens [logref: 8f1c2e7a-…]`.
 
 ### Fixed
